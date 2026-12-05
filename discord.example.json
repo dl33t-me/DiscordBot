@@ -1,0 +1,4 @@
+{
+  "alerts": "https://discord.com/api/webhooks/123456789012345678/EXAMPLE_TOKEN_REPLACE_ME",
+  "job-status": "https://discord.com/api/webhooks/234567890123456789/EXAMPLE_TOKEN_REPLACE_ME"
+}

@@ -1,0 +1,6 @@
+.env
+.env.*
+discord.json
+__pycache__/
+*.py[cod]
+.venv/

@@ -1,0 +1,10 @@
+{
+  "job_complete": {
+    "channel": "job-status",
+    "message": "Job complete: {job}"
+  },
+  "service_alert": {
+    "channel": "alerts",
+    "message": "{service}: {status}"
+  }
+}
